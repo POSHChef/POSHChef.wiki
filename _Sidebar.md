@@ -22,6 +22,15 @@
 + [[Stop-DSCCore]]
 + [[Update-POSHChef]]
 + [[ConvertFrom-JsonToHashtable]]
++ [[Invoke-ChefQuery]]
+
+[[Dependencies]]
+
+**Plugins**
+
++ [[POSHChef Plugins]]
++ [[POSHKnife Plugins]]
++ [[Custom Plugins]]
 
 **Resources**
 
@@ -36,10 +45,15 @@
 
 + [[Notifications]]
 
+**Handlers***
+
++ [[Handlers]]
++ [[Report Handlers]]
++ [[Test handlers]]
++ [[Handler Guidleines]]
+
 **Compatibility**
 
 + [[Interoperability]]
 + [[Limitations]]
 + [[Known Issues]]
-
-

@@ -13,10 +13,14 @@ The most important thing to remember here is that the module MUST be located by 
 
 Download the zip file and unpack into the chosen location or perform the following from a PowerShell command prompt.
 
-``` ruby
+```PowerShell
 PS C:\> cd "\Program Files\WindowsPowerShell\Modules"
 PS C:\Program Files\WindowsPowerShell\Modules> git clone https://github.com/POSHChef/POSHChef.git
 ```
+
+## From Chocolatey or Nuget
+
+Currently POSHChef is not configured to build for these systems.  However people will notice that there is a Nuspec file for packaging up POSHChef in source - this is no accident, it is just that the build system and therefore the publication of packages has not been wired up yet.
 
 
 

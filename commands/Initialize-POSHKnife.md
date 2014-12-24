@@ -1,6 +1,6 @@
 # Initialize-POSHKnife
 
-Along the same vien as Initialize-POSHChef this cmdlet will create and populate the settings required for using POSHKnife.
+Along the same vein as Initialize-POSHChef this cmdlet will create and populate the settings required for using POSHKnife.
 
 The configuration file for POSHKnife is almost identical in its structure, but is a different file so that it is possible to have a different identity contacting the chef server than when running POSHChef.  It will also be quite rare for a workstation machine, one that runs POSHKnife, to run POSHChef as well (although there are times, such as Development when this maybe appropriate).
 
@@ -10,8 +10,8 @@ The configuration file created by this command will be called 'knife.psd1' and w
 
 The following table shows the options for the cmdlet.
 
-|  Argument  | Mandatory |                     Description                      |   Default   |
-|------------|-----------|------------------------------------------------------|-------------|
+| Argument   | Mandatory | Description                                          | Default     |
+|:-----------|:----------|:-----------------------------------------------------|:------------|
 | server     | true      | Chef server to use                                   |             |
 | client     | true      | Name of the client accessing the server as an admin  |             |
 | client_key |           | Path to the client key                               |             |
