@@ -12,7 +12,7 @@ If not the Windows Management Framework package can be downloaded from http://ww
 
 ## Module Installation
 
-Download and install the 'Logging' and 'POSHChef' modules from GitHub.
+Download and install the 'Logging' and 'POSHChef' modules from GitHub.  This method assumes that Git is installed on the machines onto which POSHChef will be installed.  However it is possible to download the Zip file of the repository if this is not the case.  Please see [[Notes]] for more information.
 
 ```PowerShell
 PS C:\> cd \Windows\System32\WindowsPowerShell\v1.0\Modules

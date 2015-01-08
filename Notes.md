@@ -17,3 +17,7 @@ It will be uploaded correctly by POSHChef as Windows is case insensitive, howeve
     recipe[caveat::default]
 
 It will not found on Chef server as it has been registered with a capital 'c'.
+
+## Installation
+
+Currently installation of the modules is done by either cloning the repository or downloading the Zip file from Github.  In time builds will be made available so that they can be installed using NuGet and Chocolatey.
