@@ -10,17 +10,18 @@ When run on its own the cmdlet will use default values to determine where the co
 
 The following table shows the options for the cmdlet.
 
-|   Argument  |                       Description                       |           Default            |   Type  |
-|-------------|---------------------------------------------------------|------------------------------|---------|
-| runlist     | Specific runlist to use.  Path to a JSON file           |                              | string  |
-| basedir     | Base directory for POSHChef files                       | C:\POSHChef                  | string  |
-| download    | Specify if cookbooks should be downloaded               | true                         | boolean |
-| logtargets  | Array of log targets to use                             | @()                          | array   |
-| logfilename | Filename to use when logging a chef run                 | client.log                   | string  |
-| skip        | Array containing sections of chef run to miss           | @()                          | array   |
-| outputlog   | Switch to output the log messages at the end of the run | false                        | switch  |
-| config      | Path to configuration file to use                       | C:\POSHChef\conf\client.psd1 | string  |
-| force       | Force a DSC run if the previous one failed              | false                        | switch  |
+| Argument    | Description                                                                                | Default                      | Type      |
+|:------------|:-------------------------------------------------------------------------------------------|:-----------------------------|:----------|
+| runlist     | Specific runlist to use.  Path to a JSON file                                              |                              | string    |
+| basedir     | Base directory for POSHChef files                                                          | C:\POSHChef                  | string    |
+| download    | Specify if cookbooks should be downloaded                                                  | true                         | boolean   |
+| logtargets  | Array of log targets to use                                                                | @()                          | array     |
+| logfilename | Filename to use when logging a chef run                                                    | client.log                   | string    |
+| skip        | Array containing sections of chef run to miss                                              | @()                          | array     |
+| outputlog   | Switch to output the log messages at the end of the run                                    | false                        | switch    |
+| config      | Path to configuration file to use                                                          | C:\POSHChef\conf\client.psd1 | string    |
+| force       | Force a DSC run if the previous one failed                                                 | false                        | switch    |
+| attributes  | Specify a hashtable of attributes to consider.  These will override any derived attributes |                              | hashtable |
 
 Some of the parameters that are available are more geared to development and debugging.  For example the ```download``` argument can be set to false so that POSHChef does not download cookbooks from the server - this allows local editing of the cookbook files for rapid testing.
 

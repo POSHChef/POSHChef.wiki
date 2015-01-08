@@ -2,14 +2,16 @@
 
 Once POSHChef has been installed it needs to be configured so that it can perform runs on the server.  As with Chef this is achieved with a configuration file is a known directory, in this case ```C:\POSHChef```.  This is a PowerShell data file which is a hashtable and consists of the following items
 
-|     Name    |                                      Description                                       |  Default Value   |
-|-------------|----------------------------------------------------------------------------------------|------------------|
+| Name        | Description                                                                            | Default Value    |
+|:------------|:---------------------------------------------------------------------------------------|:-----------------|
 | server      | URL of the chef server to contact                                                      |                  |
 | node        | The name of the node                                                                   | <FQDN of server> |
 | environment | Environment that node belongs to in Chef                                               | _default         |
 | nugetsource | Nuget Feed to use to download updated modules from                                     |                  |
 | logs.keep   | The number of historical log directories to keep                                       | 20               |
 | client_key  | If the node has been pre-regsitered on the server, this is the path to the private key |                  |
+
+## Example Configuration
 
 A sample configuration file is shown below:
 

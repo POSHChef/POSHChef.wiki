@@ -9,6 +9,6 @@ So POSHChef was developed.  It had 3 main goals:
  - Use PowerShell as the main language so that testing can be achieved through tools such as Pester
  - Utilise Microsoft Desired State Configuration (DSC) to configure machines
 
-POSHChef is installed as a module and has a depdendency on another module called 'Logging'.  This latter module is used to log messages to different providers (such as Screen, Log Files, Event Viewer).
+POSHChef is installed as a module and has a dependency on another module called 'Logging'.  This latter module is used to log messages to different providers (such as Screen, Log Files, Event Viewer).
 
 The accompanying cookbook, called [POSHChef_cookbook](https://github.com/POSHChef/POSHChef_cookbook), is necessary to get the most out POSHChef in terms of running POSHChef as a scheduled task.  It also contains various exmaples of the concepts and ideas that are discussed in this wiki.

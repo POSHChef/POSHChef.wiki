@@ -27,7 +27,7 @@ The validator is used when the node is to perform self-registration.  This means
 
 ### Example 1
 
-``` PowerShell
+```PowerShell
 PS C:\> Intialize-POSHChef -server https://oven.poshchef.com -nodename mushroom.poshchef.local -validator c:\temp\validator.pem
 ```
 

@@ -1,9 +1,12 @@
 [[Home]]
+[[Quick Start]]
 
 **Installation**
 
 + [[Install]]
++ [[Configuration]]
 + [[POSHChef Configuration]]
++ [[POSHKnife Configuration]]
 
 **Usage**
 
@@ -40,6 +43,7 @@
 + [[Log Resource]]
 + [[Registry Resource]]
 + [[Remote File Resource]]
++ [[Template Resource]]
 
 **Notifications**
 
@@ -52,8 +56,25 @@
 + [[Test handlers]]
 + [[Handler Guidleines]]
 
+**Tutorial**
+
++ [[Tutorial]]
++ [[Create Cookbook]]
++ [[Update Metadata Files]]
++ [[Create Template]]
++ [[Create Default Recipe]]
++ [[Create Tests]]
++ [[Upload to Chef Server]]
++ [[Create Role]]
++ [[Upload Role]]
++ [[Assign Role]]
++ [[Execute POSHChef]]
+
 **Compatibility**
 
 + [[Interoperability]]
 + [[Limitations]]
 + [[Known Issues]]
+
+[[Notes]]
+[[ToDo]]
