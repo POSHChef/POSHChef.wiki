@@ -11,6 +11,7 @@
 **Usage**
 
 + [[Running POSHChef]]
++ [[Running POSHKnife]]
 
 **Commands**
 
