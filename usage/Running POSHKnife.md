@@ -20,7 +20,7 @@ PS C:\> poshknife
 
 Just by running the command on its own will list out all of the plugins known to the system, including any custom ones that have been developed.
 
-<img src="/images/poshknife_list_plugins" alt="POSHKnife list plugins">
+<img src="../images/poshknife_list_plugins" alt="POSHKnife list plugins">
 
 As can be seen this is quite a long list and it maybe that just one item is of interest.  For example the following command will list out all the actions that are available when working with the ```node``` item.
 
@@ -28,7 +28,7 @@ As can be seen this is quite a long list and it maybe that just one item is of i
 PS C:\> poshknife node
 ```
 
-<img src="/images/poshknife_node_actions" alt="POSHKnife node actions">
+<img src="../images/poshknife_node_actions" alt="POSHKnife node actions">
 
 ### Show help about a plugin
 

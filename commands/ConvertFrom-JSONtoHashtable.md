@@ -27,7 +27,7 @@ PS C:\> $result = ConvertFrom-Json $json
 
 results in the following error:
 
-<img src="/images/convert_from_json_failure.png" alt="POSHChef Icon">
+<img src="../images/convert_from_json_failure.png" alt="POSHChef Icon">
 
 The ```ConvertFrom-JSONtoHashtable``` cmdlet uses the .NET JavaScript library to convert the JSON into a hastable which is much easier to modify and it is case sensitive so the if the command is modified to:
 
@@ -37,14 +37,14 @@ PS C:\> $result = ConvertFrom-JsonToHashtable $json
 
 There are no errors and the result is a Dictionary`2 object which can used as a Hashtable:
 
-<img src="/images/convert_from_json_to_hashtable.png" alt="POSHChef Icon">
+<img src="../images/convert_from_json_to_hashtable.png" alt="POSHChef Icon">
 
 ## Parameters
 
 The following table shows the options for the cmdlet.
 
-|   Argument  | Mandatory |               Description               | Default |
-|-------------|-----------|-----------------------------------------|---------|
+| Argument    | Mandatory | Description                             | Default |
+|:------------|:----------|:----------------------------------------|:--------|
 | InputObject | Yes       | The JSON object to turn into dictionary |         |
 
 ## Examples
@@ -56,5 +56,3 @@ PS C:\> $result = $json | ConvertFrom-JsonToHashtable
 ```
 
 The command supports using the pipeline to pass in data.  This is the equivalent to the command used in the description of this cmdlet.
-
-
