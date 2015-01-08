@@ -1,4 +1,4 @@
-[[Home]]
+[[Home]]<br />
 [[Quick Start]]
 
 **Installation**
@@ -49,12 +49,12 @@
 
 + [[Notifications]]
 
-**Handlers***
+**Handlers**
 
 + [[Handlers]]
-+ [[Report Handlers]]
-+ [[Test handlers]]
-+ [[Handler Guidleines]]
++ [[Report Handler]]
++ [[Test handler]]
++ [[Handler Guidelines]]
 
 **Tutorial**
 
