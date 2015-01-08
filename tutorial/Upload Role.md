@@ -10,4 +10,4 @@ PS C:\> poshknife role upload -path c:\chef-repo\roles\trainee.json
 
 The output from the role will be similar to the following:
 
-<img src="../images/poshknife_role_upload.png" alt="POSHKnife Role Upload">
+<img src="../wiki/images/poshknife_role_upload.png" alt="POSHKnife Role Upload">

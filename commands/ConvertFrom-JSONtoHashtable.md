@@ -27,7 +27,7 @@ PS C:\> $result = ConvertFrom-Json $json
 
 results in the following error:
 
-<img src="../images/convert_from_json_failure.png" alt="POSHChef Icon">
+<img src="../wiki/images/convert_from_json_failure.png" alt="POSHChef Icon">
 
 The ```ConvertFrom-JSONtoHashtable``` cmdlet uses the .NET JavaScript library to convert the JSON into a hastable which is much easier to modify and it is case sensitive so the if the command is modified to:
 
@@ -37,7 +37,7 @@ PS C:\> $result = ConvertFrom-JsonToHashtable $json
 
 There are no errors and the result is a Dictionary`2 object which can used as a Hashtable:
 
-<img src="../images/convert_from_json_to_hashtable.png" alt="POSHChef Icon">
+<img src="../wiki/images/convert_from_json_to_hashtable.png" alt="POSHChef Icon">
 
 ## Parameters
 

@@ -47,6 +47,6 @@ Time taken for configuration job to complete is 0.384 seconds
 
 The end of the output will contain information about how long it took for POSHChef to complete the run and if the tests have been enabled the output from the tests, for example:
 
-<img src="../images/poshchef_status.png" alt="POSHChef run status">
+<img src="../wiki/images/poshchef_status.png" alt="POSHChef run status">
 
 This screenshot shows how long the run took and that there was one test and it passed.

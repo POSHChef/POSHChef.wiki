@@ -65,7 +65,7 @@ NOTE:  For more information about the cookbook_upload plugin please refer to the
 
 This will upload all the files in the cookbook to the chef server.  The output will be similar to the following:
 
-<img src="../images/poshknife_cookbook_upload.png" alt="POSHKnife Cookbook Upload">
+<img src="../wiki/images/poshknife_cookbook_upload.png" alt="POSHKnife Cookbook Upload">
 
 Now if the directory structure is checked again the stub files for the recipes and the metadata files have all been created.
 

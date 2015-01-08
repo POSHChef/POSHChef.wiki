@@ -20,4 +20,4 @@ PS C:\> poshknife -name trainee -action create -type cookbook
 
 This command will create a brand new cookbook in the configured cookbook directory.  The output of the command will be similar to the following:
 
-<img src="../images/poshknife_cookbook_create.png" alt="POSHKnife Cookbook Create">
+<img src="../wiki/images/poshknife_cookbook_create.png" alt="POSHKnife Cookbook Create">
