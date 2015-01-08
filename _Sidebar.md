@@ -77,5 +77,5 @@
 + [[Limitations]]
 + [[Known Issues]]
 
-[[Notes]]
+[[Notes]]<br />
 [[ToDo]]
