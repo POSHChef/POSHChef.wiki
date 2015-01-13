@@ -6,7 +6,7 @@ POSHChef is one of the technologies that is being used to automatically create e
 
 The process of building up environments is as follows:
 
-<img src="wiki/images/create_environment.png" alt="Create Environment" />
+<img src="../wiki/images/create_environment.png" alt="Create Environment" />
 
 As can be seen POSHChef is used once the machine has been created and it has been powered on.  
 
