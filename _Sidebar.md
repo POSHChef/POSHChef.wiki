@@ -14,7 +14,7 @@
 
 + [[Running POSHChef]]
 + [[Running POSHKnife]]
-+ [[Using Enviornment Variables]]
++ [[Using Environment Variables]]
 
 **Commands**
 
