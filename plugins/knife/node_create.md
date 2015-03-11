@@ -23,4 +23,3 @@ This plugin allows this to take place
 |environment    |Environment, if any, that the machine should belong to                |false     |false        |[String]::Empty|
 
 
-

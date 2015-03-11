@@ -40,4 +40,3 @@ Will display the help that is associated with the node_delete plugin
 Show any examples that have been added to the help in the plugin
 
 
-

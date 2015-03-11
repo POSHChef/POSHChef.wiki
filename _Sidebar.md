@@ -1,6 +1,7 @@
 [[Home]]<br />
 [[Background]]<br />
-[[Quick Start]]
+[[Quick Start]]<br />
+[[Updates]]
 
 **Installation**
 
@@ -13,6 +14,7 @@
 
 + [[Running POSHChef]]
 + [[Running POSHKnife]]
++ [[Using Enviornment Variables]]
 
 **Commands**
 

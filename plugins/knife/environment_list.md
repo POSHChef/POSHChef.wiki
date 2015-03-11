@@ -13,6 +13,9 @@ Display a list of all the environments that have been registered with the chef s
 
 No additional parameters are required for this operation
 
+If the plugin detects that the list of environments should be returned to a variable
+then the object is passed back and nothing is outputted to tje screen.
+
 
 ## Examples
 
@@ -21,6 +24,5 @@ No additional parameters are required for this operation
     PS C:\> Invoke-POSHKnife environment list
 
 List all the environments
-
 
 

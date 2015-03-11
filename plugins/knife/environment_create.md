@@ -19,4 +19,3 @@ Create the named environments on the chef server
 |descriptions   |String array of descriptions that should be applied to each node      |false     |false        |@()            |
 
 
-

@@ -29,4 +29,3 @@ The name parameter is a string array and will accept multiple environment names.
 Remove the environment '01Test' from the chef server
 
 
-

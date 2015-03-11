@@ -5,7 +5,7 @@ Upload an environment object to the chef server
 
 ## Syntax
 
-    environment_upload [[-path] <String[]>] [<CommonParameters>]
+    environment_upload [[-InputObject] <Object>] [[-names] <String[]>] [<CommonParameters>]
 
 ## Detailed Description
 
@@ -19,22 +19,30 @@ is valid.  If not then an error message regarding the fault will be presented.
 The function will check that the environment file is valid JSON before an upload
 is attempted.
 
-Unlike cookbooks the full path to the role(s) file must be specified.  Multiple paths
-to role files can be specified
+Like cookbooks and roles it is possible to specify the name of the environment
+file to upload and the system will assume this is part of the chef_repo that has been
+specifed in the POSHKnife configuration file
 
 ## Parameters
 
 |Name           |Description                                                           |Required  |PipelineInput|DefaultValue   |
 |---------------|----------------------------------------------------------------------|----------|-------------|---------------|
-|path           |String array of paths to the roles to upload                          |false     |false        |               |
+|InputObject    |An environment object                                                 |false     |false        |               |
+|names          |Array of names of the environments to be uploaded these will assumed |false     |false        |               |
 
 ## Examples
 
 ### Example 1
 
-    PS C:\> Invoke-POSHKnife role upload -path "c:\temp\roles\base.json"
+    PS C:\> Invoke-POSHKnife environment upload -name Base,POSHChef
 
-This will attempt to upload the role contained within the 'base.json' file
+This will attempt to upload the environment files that are part of the <chef_repo>/environment
+folder.  It will append the .json file extension so the end of the specified files
 
+### Example 2
+
+    PS C:\> Invoke-POSHKnife environment upload -path "c:\temp\roles\base.json"
+
+This will attempt to upload the environment contained within the 'base.json' file
 
 

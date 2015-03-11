@@ -14,6 +14,9 @@ to be able to get this on the command line.
 
 No additional parameters are required for this plugin
 
+If the plugin detects that a result is expected then it will pass back an object
+instead of outputting to the screen.
+
 
 ## Examples
 
@@ -21,7 +24,13 @@ No additional parameters are required for this plugin
 
     PS C:\> Invoke-POSHKnife node list
 
-Will list out the node
+Will list out the names of the nodes on the server
 
+### Example 2
+
+    PS C:\> $list = Invoke-POSHKnife node list
+
+A hashtable will be returned that contains the names of the nodes as keys and the value
+is the HREF to that node on the chef server.
 
 

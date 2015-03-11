@@ -39,4 +39,3 @@ Attempt to delete the user 'fred'
 Attempt to remove the users 'fred' and 'foo'.
 
 
-

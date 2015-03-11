@@ -29,4 +29,3 @@ This plugin allows one or more nodes to be removed from chef.
 Attempt to remove the node 'test01.example.co.uk' from the chef server.
 
 
-

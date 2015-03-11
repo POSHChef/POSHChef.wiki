@@ -39,4 +39,3 @@ e.g. local disk, share, HTTP etc
 This will attempt to copy the named plugin from the specified location to the local machine
 
 
-

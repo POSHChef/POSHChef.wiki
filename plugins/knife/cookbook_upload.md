@@ -21,7 +21,7 @@ are uploaded the function will check for PowerShell based recipe files in:
 
 	files\default\POSHChef\recipes
 
-For any file that is found a '.rb' version will be created in 
+For any file that is found a '.rb' version will be created in
 
 	recipes\
 
@@ -34,7 +34,7 @@ During upload those files that have been uploaded will be highlighted (when view
 
 |Name           |Description                                                           |Required  |PipelineInput|DefaultValue   |
 |---------------|----------------------------------------------------------------------|----------|-------------|---------------|
-|name           |Name of the cookbook to create                                        |false     |false        |               |
+|name           |Name of the cookbook(s) to upload                                     |false     |false        |               |
 |path           |The path where the cookbook should be created                         |false     |false        |               |
 
 ## Examples
@@ -50,6 +50,5 @@ Upload the 'IIS' cookbook located in the directory as specified in the 'knife.ps
     PS C:\> Invoke-POSHKnife cookbook upload -name IIS -path C:\temp\cookbooks
 
 Attempt to upload the cookbook 'IIS' from the path 'C:\temp\cookbooks'
-
 
 

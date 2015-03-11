@@ -42,4 +42,3 @@ Creates a new client called 'foo'.  The user will have admin rights within the C
 Creates two new clients and save the private key as 'foo.pem' and 'bar.pem'.
 
 
-

@@ -1,0 +1,49 @@
+# Updates
+
+Whenever an update to POSHChef is made this page will be updated with information about what has been changed or removed.
+
+## Wednesday 11 March 2015
+
+A number of core functions have been tidied up and the core knife plugins now call central functions when applicable.  For example when getting a list of environments from the command line, it calls the new ```Get-Environment``` function to return the results.
+
+Many plugins can now accept an object of the type that they work with.  So it is now possible to download a node into an object, modify one of its default attributes and then push it back up to the server.  The following code snippet shows how to do this.
+
+```PowerShell
+PS C:\> $node = POSHKnife node show -name server-01.poshchef.com
+PS C:\> $node.default_attributes.foo = "bar"
+PS C:\> POSHKnife node edit -name $node
+```
+
+### Features
+
+- The configuration files that POSHKnife and POSHChef should use can now be set in an environment variable
+- This Update page has been added to the wiki
+- New knife plugins have been added
+  - node_runlist - update a node's runlist from the command
+  - node_environment - change the environment a node belongs to
+  - node_edit - Push a modified version of the node in JSON format to the Chef server
+  - cookbook_list - Retrieve a list of the cookbooks registered on the Chef server
+  - cookbook_extend - Extend a community cookbook to include the POSHChef file structure
+  - environment_show - Retrieves the named environment
+- Plugins that return a list of objects will detect if the result is required in a variable and then output to the pipeline if it is.  Plugins that this applies to are:
+  - client_list
+  - databag_list
+  - user_list
+  - environment_list
+  - environment_show
+  - node_list
+  - node_show
+  - role_list
+  - role_show
+- It is possible to download certain Chef types and save them in a file.  This works with 'Roles', 'Environments' and 'Nodes'.
+  - For an example please refer to the [[role_show]] page.
+
+### Bug Fixes
+
+- Errors from the Chef REST api are now displayed properly
+- POSHChef checks for a role's existence before attempting to download (#13)
+- Runlist can be modified from POSHKnife (#4)
+
+### Miscellaneous
+
+- Remove highly experimental knife plugins from source tree

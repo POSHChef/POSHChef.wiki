@@ -19,4 +19,3 @@ Performs a search against the specified index in chef
 |query          |The query to run                                                      |false     |false        |               |
 
 
-

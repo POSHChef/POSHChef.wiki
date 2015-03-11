@@ -27,4 +27,3 @@ To delete items requires the use of the delete switch and a list of items to rem
 |items          |String array of items to be removed                                   |false     |false        |               |
 
 
-

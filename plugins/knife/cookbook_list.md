@@ -17,6 +17,9 @@ it, it does will not provide any feed back about the correct name.
 
 This function has no parameters
 
+If the plugin detects that a result is expected then it will return an object
+instead of outputting it to the screen
+
 
 ## Examples
 
@@ -26,5 +29,12 @@ This function has no parameters
 
 List the cookbooks on the server
 
+### Example 2
+
+    PS C:\> $list = Invoke-POSHKnife cookbook list
+
+Will result in a hashtable of all the cookbooks known to the chef server.
+The key of the hashtable is the name of the cookbook and the value is the HREF to that
+cookbook on the chef server.
 
 

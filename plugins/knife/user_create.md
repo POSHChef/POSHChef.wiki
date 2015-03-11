@@ -31,8 +31,7 @@ is useful to be able to email people their information immediately.
 |Name           |Description                                                           |Required  |PipelineInput|DefaultValue   |
 |---------------|----------------------------------------------------------------------|----------|-------------|---------------|
 |name           |List of names of users to create                                      |false     |false        |               |
-|passwords      |Array of passwords to assign to each user
-If this is null then automa|false     |false        |               |
+|passwords      |Array of passwords to assign to each user If this is null then automa|false     |false        |               |
 |admin          |Switch to specify if this user should be an administrator or not      |false     |false        |False          |
 |output         |Specify a directory that newly created user details should be saved in|false     |false        |[String]::Empty|
 
@@ -44,7 +43,7 @@ If this is null then automa|false     |false        |               |
 
 Key                                                               Name                                                              Password
 ---                                                               ----                                                              --------
------BEGIN RSA PRIVATE KEY-----...                                foo                                                               foobar  
+-----BEGIN RSA PRIVATE KEY-----...                                foo                                                               foobar
 
 Creates a new user called 'foo' with a password of 'foobar'.  The user will have admin rights within the Chef system.
 
@@ -53,6 +52,5 @@ Creates a new user called 'foo' with a password of 'foobar'.  The user will have
     PS C:\> Invoke-POSHKnife -name foo,bar -output c:\temp\users
 
 Creates two new users with automatically generated passwords and saves the details as 'foo.txt' and 'bar.txt'.
-
 
 

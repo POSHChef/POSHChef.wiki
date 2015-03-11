@@ -30,4 +30,3 @@ This plugin allows one or more nodes to be removed from chef.
 Attempt to remove the user 'foo' from the chef server.
 
 
-

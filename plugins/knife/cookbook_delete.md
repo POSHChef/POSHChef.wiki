@@ -16,8 +16,6 @@ Uses the Chef Server API to delete the specified cookbooks
 |Name           |Description                                                           |Required  |PipelineInput|DefaultValue   |
 |---------------|----------------------------------------------------------------------|----------|-------------|---------------|
 |name           |Name(s) of the cookbooks that the files should be listed from         |false     |false        |               |
-|version        |version of the cookbook to list out
-Default: _latest                 |false     |false        |               |
-
+|version        |version of the cookbook to list out Default: _latest                 |false     |false        |               |
 
 
