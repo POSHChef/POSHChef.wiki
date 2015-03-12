@@ -2,6 +2,19 @@
 
 Whenever an update to POSHChef is made this page will be updated with information about what has been changed or removed.
 
+## Thursday 12 March 2015
+
+As noted in issue [#25](https://github.com/POSHChef/POSHChef/issues/25) there are some inaccuracies in the documenation.  This update corrects this.  The pages that have been updated are:
+
+- [[Initialize-POSHChef]]
+- [[Initialize-POSHKnife]]
+- [[POSHChef Configuration]]
+- [[POSHKnife Configuration]]
+
+Additionally this issue highlighted the fact that when a private key is specified in either of the Intialize functions it is moved from the original location.  This has been changed to a copy as that key may have been used for something else.  It is possible to prevent this copy using the ```-nocopykey``` argument.
+
+Added Glossary page which list out the acronyms used in this Wiki and in POSHChef.
+
 ## Wednesday 11 March 2015
 
 A number of core functions have been tidied up and the core knife plugins now call central functions when applicable.  For example when getting a list of environments from the command line, it calls the new ```Get-Environment``` function to return the results.

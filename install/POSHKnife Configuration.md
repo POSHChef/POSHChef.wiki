@@ -4,13 +4,14 @@ The poshknife configuration is very similar to that of the POSHChef configuratio
 
 The reason that there are two files is that it is assumed that POSHChef and POSHKnife will not normally be run on the same machine (although there is nothing stopping this).  It also allows different accounts to be used for the different functions when accessing Chef.
 
-| Name          | Description                                                                            | Default Value |
-|:--------------|:---------------------------------------------------------------------------------------|:--------------|
-| server        | URL of the chef server to contact                                                      |               |
-| node          | Name of the client that has been created for this user                                 |               |
-| logs.keep     | The number of historical log directories to keep                                       | 20            |
-| client_key    | If the node has been pre-regsitered on the server, this is the path to the private key |               |
-| cookbook_path | Path to where the cookbooks are located on the workstation                             |               |
+| Name       | Description                                                                            | Default Value | Alias    |
+|:-----------|:---------------------------------------------------------------------------------------|:--------------|:---------|
+| server     | URL of the chef server to contact                                                      |               |          |
+| node       | Name of the client that has been created for this user                                 |               | username |
+| keep.logs  | The number of historical log directories to keep                                       | 20            |          |
+| client_key | If the node has been pre-regsitered on the server, this is the path to the private key |               |          |
+| chef_repo  | Path to root directory of the Chef repository                                          | Empty         |          |
+| apiversion | API Version to use when communicating with the Chef server                             | 12.0.2        |          |
 
 ## Example Configuration
 
@@ -30,7 +31,16 @@ The following shows and example of the configuration file used for POSHKnife.
     client_key = "client.key"
 
     # Path to where cookbooks are being developed
-    cookbook_path = "C:\chef-repo\cookbooks"
+    chef_repo = "C:\chef-repo"
+
+    # The version of the API to use when communicting with the Chef server
+    apiversion = "12.0.2"
+
+    # Set the number of log directories to keep
+    logs = @{
+      keep = 20
+    }
+
 }
 ```
 

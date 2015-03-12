@@ -10,6 +10,9 @@ Once POSHChef has been installed it needs to be configured so that it can perfor
 | nugetsource | Nuget Feed to use to download updated modules from                                     |                  |
 | logs.keep   | The number of historical log directories to keep                                       | 20               |
 | client_key  | If the node has been pre-regsitered on the server, this is the path to the private key |                  |
+| apiversion  | Version of the API to use on the Chef server                                           | 12.0.2           |
+| mof.archive | Whether or not to archive MOF files                                                    | false            |
+| mof.keep    | Number of MOF files to archive                                                         | 20               |
 
 ## Example Configuration
 
@@ -35,4 +38,4 @@ Any relative paths that are specified are assumed to be relative to the base dir
 
     C:\POSHChef\conf\client.pem
 
-Built into POSHChef is a command that will create this configuation file for you.  Please refer to the [[Initialize-POSHChef]] command for more information.
+Built into POSHChef is a command that will create this configuration file for you.  Please refer to the [[Initialize-POSHChef]] command for more information.

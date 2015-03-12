@@ -8,16 +8,25 @@ It will generate the 'client.psd1' file in the configuration directory for POSHC
 
 The following table shows the options for the cmdlet.
 
-|   Argument  | Mandatory |                  Description                   |    Default     |
-|-------------|-----------|------------------------------------------------|----------------|
-| server      | true      | Chef server to use                             |                |
-| nodename    | true      | Name of the node as it will be seen in Chef    | FQDN of server |
-| keeplogs    |           | Number of log directories to keep              | 20             |
-| validator   |           | Path to the Chef validator key                 |                |
-| client_key  |           | Path to the node's client key                  |                |
-| basedir     |           | Base directory for POSHChef files              | c:\POSHChef    |
-| environment |           | Enviromment node is a member of                | _default       |
-| nugetsource |           | If module is in Nuget what the nuget server is |                |
+| Argument    | Mandatory | Description                                                                | Default        | Alias |
+|:------------|:----------|:---------------------------------------------------------------------------|:---------------|:------|
+| server      | true      | Chef server to use                                                         |                |       |
+| nodename    | true      | Name of the node as it will be seen in Chef                                | FQDN of server |       |
+| name        |           | Name of the configuration file to create                                   | client         |       |
+| keeplogs    |           | Number of log directories to keep                                          | 20             |       |
+| validator   |           | Path to the Chef validator key                                             |                |       |
+| client_key  |           | Path to the node's client key                                              |                | key   |
+| key_dir     |           | Subdirectory in conf folder that the key should be copied to               |                |       |
+| basedir     |           | Base directory for POSHChef files                                          | c:\POSHChef    |       |
+| environment |           | Enviromment node is a member of                                            | _default       |       |
+| nugetsource |           | If module is in Nuget what the nuget server is                             |                |       |
+| mofarchive  |           | Specify if MOF files should be archived for debugging                      | false          |       |
+| mofcount    |           | The number of MOF files to keep if archiving                               | 20             |       |
+| apiversion  |           | The API Version to use when communicating with the chef server             | 12.0.2         |       |
+| force       |           | Specify if an exising configuration file should be overwritten             | false          |       |
+| nocopykey   |           | Specify that the system should use the private key in its current location | false          |       |
+
+When a name is specified for the configuration file the extension of 'psd1' does not need to be specified.
 
 The 'valdidator' and 'client_key' are mutually exclusive.  The path to the client key can be specified if the node has been pre-registered on the server.  This will mean that the run list may already have been specified.
 

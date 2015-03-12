@@ -10,18 +10,23 @@ The configuration file created by this command will be called 'knife.psd1' and w
 
 The following table shows the options for the cmdlet.
 
-| Argument      | Mandatory | Description                                          | Default     |
-|:--------------|:----------|:-----------------------------------------------------|:------------|
-| server        | true      | Chef server to use                                   |             |
-| client        | true      | Name of the client accessing the server as an admin  |             |
-| client_key    |           | Path to the client key                               |             |
-| keeplogs      |           | Number of log directories to keep                    | 20          |
-| basedir       |           | Base directory for POSHChef files                    | c:\POSHChef |
-| cookbook_path |           | Path to the directory containing the chef repository | Empty       |
+| Name       | Description                                                                            | Default Value | Alias    |
+|:-----------|:---------------------------------------------------------------------------------------|:--------------|:---------|
+| server     | URL of the chef server to contact                                                      |               |          |
+| client     | Name of the client that has been created for this user                                 |               | username |
+| keeplogs   | The number of historical log directories to keep                                       | 20            |          |
+| key        | If the node has been pre-regsitered on the server, this is the path to the private key |               |          |
+| keydir     | Sub directory of the configuration folder that the key should be stored in             | Empty         |          |
+| basedir    | Base directory for POSHChef files                                                      | C:\POSHChef   |          |
+| chef_repo  | Path to root directory of the Chef repository                                          | Empty         |          |
+| name       | Name of the configuration file                                                         | knife         |          |
+| apiversion | Set the API version when communicating with Chef                                       | 12.0.2        |          |
+| force      | Specify if an exiting file should be overwritten                                       | false         |          |
+| nocopykey  | Specify that the key should be kept in its current location                            | false         |          |
 
-The 'clientkey' is specified as the path to the private key that has been provided by the Chef administrator.  It will be copied to the configuration directory by this command.
+When a key is specified in this command the default action is to copy it to the POSHChef conf directory.  However specifying the 'nocopykey' argument will stop this from happening.
 
-The 'cookbook_path' allows the POSHKnife command to work out where cookbooks should be created and where there are to be uploaded from.  It is an assistance variable to help reduce the amount of typing that needs to be done on the command line.
+When specifying the private key it is possible to use an HTTP URL which will cause the cmdlet to download the file and copy it into the configuration directory.  This is the reason that the default action is to copy the file.  POSHKnife itself does not understand how to deal with a URI or UNC path.  Even if it is was made to do so the overhead, requirements and potential security problems would suggest that is is not a practical idea.
 
 NB The file that this cmdlet creates is a standard PowerShell data file and as such can be created manually if required.
 
@@ -30,15 +35,25 @@ NB The file that this cmdlet creates is a standard PowerShell data file and as s
 ### Example 1
 
 ``` PowerShell
-PS C:> Intialize-POSHKnife -server https://oven.poshchef.com -client licken -client_key c:\client.pem -cookbook c:\src\chef-repo
+PS C:> Intialize-POSHKnife -server https://oven.poshchef.com -client licken -key c:\client.pem -chef_repo c:\src\chef-repo
 ```
 
 This command will set up the file so that it communicates with the named Chef server using the client 'licken'.  The file will be saved as 'knife.psd1' in the configuration directory.
+The key will be copied from 'c:\client.pem' into 'C:\POSHChef\conf\client.pem', assuming that the basedir for POSHChef is 'C:\POSHChef'.
 
 ### Example 2
 
 ``` PowerShell
-PS C:> Intialize-POSHKnife -server https://microwave.poshchef.com -client wellington -client_key c:\client.pem -cookbook c:\src\chef-repo -filename microwave
+PS C:> Intialize-POSHKnife -server https://microwave.poshchef.com -client wellington -key c:\client.pem -chef_repo c:\src\chef-repo -name microwave
 ```
 
 This example creates a very similar file to the previous command, but it is saved as a different file.  This allows the same workstation to manage multiple chef servers when the POSHChef command is used with the '-config' option.
+The key will be copied from 'c:\client.pem' into 'C:\POSHChef\conf\client.pem', assuming that the basedir for POSHChef is 'C:\POSHChef'.
+
+### Example 3
+
+```powershell
+PS C:\> Intialize-POSHKNife -server https://fridge.poshchef.com -client wellington -key c:\POSHChef\conf\client.pem -chef_repo c:\src\chef_repo -name fridge -nocopykey
+```
+
+In this example the same private key is being used on a different Chef server.  The command will reuse the existing key and not attempt to copy it (which would be an illegal operation anyway) because of the ```-nopcopy``` argument.
