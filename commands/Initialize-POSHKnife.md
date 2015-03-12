@@ -28,6 +28,8 @@ When a key is specified in this command the default action is to copy it to the 
 
 When specifying the private key it is possible to use an HTTP URL which will cause the cmdlet to download the file and copy it into the configuration directory.  This is the reason that the default action is to copy the file.  POSHKnife itself does not understand how to deal with a URI or UNC path.  Even if it is was made to do so the overhead, requirements and potential security problems would suggest that is is not a practical idea.
 
+If the specified key already exists in the target location and has the same contents, the file will not be copied.  This means that an existing file can be set without the need for the 'nocopykey' argument.
+
 NB The file that this cmdlet creates is a standard PowerShell data file and as such can be created manually if required.
 
 ## Examples
@@ -53,7 +55,7 @@ The key will be copied from 'c:\client.pem' into 'C:\POSHChef\conf\client.pem', 
 ### Example 3
 
 ```powershell
-PS C:\> Intialize-POSHKNife -server https://fridge.poshchef.com -client wellington -key c:\POSHChef\conf\client.pem -chef_repo c:\src\chef_repo -name fridge -nocopykey
+PS C:\> Intialize-POSHKNife -server https://fridge.poshchef.com -client wellington -key c:\POSHChef\conf\client.pem -chef_repo c:\src\chef_repo -name fridge
 ```
 
-In this example the same private key is being used on a different Chef server.  The command will reuse the existing key and not attempt to copy it (which would be an illegal operation anyway) because of the ```-nopcopy``` argument.
+In this example the same private key is being used on a different Chef server.  The command will reuse the existing key and not attempt to copy it (which would be an illegal operation anyway) because the source and target will be the same file.

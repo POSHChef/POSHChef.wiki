@@ -32,6 +32,8 @@ The 'valdidator' and 'client_key' are mutually exclusive.  The path to the clien
 
 The validator is used when the node is to perform self-registration.  This means that the runlist needs to be specified on the command line when 'Invoke-POSHChef' is run.
 
+If the specified key already exists in the target location and has the same contents, the file will not be copied.  This means that an existing file can be set without the need for the 'nocopykey' argument.
+
 ## Examples
 
 ### Example 1
@@ -49,3 +51,11 @@ PS c:\> Initalize-POSHChef -server https://oven.poshchef.com -nodename mushroom.
 ```
 
 This example is the same as the previous except that the node has been pre-registered on the chef server so we already have it's private key.  It is also has a nuget server configured which will allow the module to be updated using the 'Update-POSHChef' cmdlet.
+
+### Example 3
+
+``` PowerShell
+PS c:\> Initalize-POSHChef -server https://oven.poshchef.com -nodename mushroom.poshchef.local -client c:\poshchef\conf\client.pem -nuget http://nuget.poshchef.com/POSHChefFeed
+```
+
+In this example the system is being told to use a key that already exists in the configuration directory.  Due to the way in which it is checked the file will be used as is without the need for the ```-nocopykey``` argument.
