@@ -2,6 +2,12 @@
 
 Whenever an update to POSHChef is made this page will be updated with information about what has been changed or removed.
 
+## Saturday 13 March 2015
+
+Refactored module so that metadata about it is retrieved at import time.  This is to address an issue which can occur during development.  This is documented in [#26](https://github.com/POSHChef/POSHChef/issues/26).
+
+Renamed ```Intialize-Session``` to ```Update-Session```.
+
 ## Thursday 12 March 2015
 
 As noted in issue [#25](https://github.com/POSHChef/POSHChef/issues/25) there are some inaccuracies in the documenation.  This update corrects this.  The pages that have been updated are:
