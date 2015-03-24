@@ -13,7 +13,7 @@ The following is a list of the plugins that are available:
 | [[cookbook_delete]]    | Delete a cookbook from the chef server                                  | stable |
 | [[cookbook_extend]]    | Extend a community cookbook to support POSHChef                         | stable |
 | [[cookbook_files]]     | List the files in a cookbook from the chef server                       | stable |
-| [ [[cookbook_list]]]   | List cookbooks that are on the Chef server                              | stable |
+| [[cookbook_list]]]     | List cookbooks that are on the Chef server                              | stable |
 | [[cookbook_upload]]    | Upload a cookbook to the chef server                                    | stable |
 | [[databag_create]]     | Create a new databag on the chef server                                 | stable |
 | [[databag_delete]]     | Remove a databag or databag items from a databag                        | stable |
