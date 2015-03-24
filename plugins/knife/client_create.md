@@ -31,7 +31,7 @@ or optionally can be saved to a file
 
 Key                                                               Name                                                              Password
 ---                                                               ----                                                              --------
------BEGIN RSA PRIVATE KEY-----...                                foo                                                               foobar  
+-----BEGIN RSA PRIVATE KEY-----...                                foo                                                               foobar
 
 Creates a new client called 'foo'.  The user will have admin rights within the Chef system.
 

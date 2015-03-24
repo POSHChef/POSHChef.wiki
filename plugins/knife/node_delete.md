@@ -18,7 +18,7 @@ This plugin allows one or more nodes to be removed from chef.
 
 |Name           |Description                                                           |Required  |PipelineInput|DefaultValue   |
 |---------------|----------------------------------------------------------------------|----------|-------------|---------------|
-|name           |List of names of users to delete                                      |false     |false        |               |
+|name           |List of names of nodes to delete                                      |false     |false        |               |
 
 ## Examples
 

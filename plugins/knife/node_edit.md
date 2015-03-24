@@ -27,7 +27,7 @@ plugin as well.  This information will be used as is and uploaded to the chef se
 |name           |Name of the node to update                                            |false     |false        |               |
 |folder         |Directory that the file should be located in. This is applicable when|false     |false        |[String]::Empty|
 |filename       |Filename of the role By default this will be the name of the node wit|false     |false        |[String]::Empty|
-|format         |The format of the file, by default this will be json                  |false     |false        |               |
+|format         |The format of the file, by default this will be json                  |false     |false        |json           |
 |node           |Ability to specify a node object which will allow the node to be updat|false     |false        |[String]::Empty|
 
 ## Examples

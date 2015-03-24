@@ -2,6 +2,15 @@
 
 Whenever an update to POSHChef is made this page will be updated with information about what has been changed or removed.
 
+## Tuesday 24 March 2015
+
+Added ability for POSHKnife plugins to have parameter annotation (using the CmdletBinding() class), this is logged in issue [#24](https://github.com/POSHChef/POSHChef/issues/24).  This means that mandatory parameters and default values are now respected properly.
+Due to the way in which the plugin framework works it will not be possible to pipeline values to a knife plugin.
+
+The databag plugins were not working properly and there was no way that a databag or a databag item could be removed from the chef server, [#27](https://github.com/POSHChef/POSHChef/issues/27).  Now this has been resolved and a new plugin 'databag delete' has been added.  Please refer to [[Databag Delete]] for more information.
+
+Other housekeeping in the code has also been performed.  One function is the 'Confirm-Parameters'.  This allows plugins to define a list of mandatory parameters that are then checked, without the 'Mandatory' flag on the parameter.  The reason for this is that all of the missing parameters can be listed out as an error message with some help, rather then going through it one at a time.  The 'Confirm-Parameters' function is not exported, so cannot be used in PowerShell console, but it is usable from within a knife plugin.
+
 ## Saturday 13 March 2015
 
 Refactored module so that metadata about it is retrieved at import time.  This is to address an issue which can occur during development.  This is documented in [#26](https://github.com/POSHChef/POSHChef/issues/26).

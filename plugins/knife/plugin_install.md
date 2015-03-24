@@ -12,8 +12,8 @@ Installs a custom plugin from a specified source
 Although there are a few standard knife plugins for POSHChef, there is a plugin architecture that allows
 people to create custom plugins to perform different tasks.
 
-One such use case is to synchronise the environments on the Chef server with another repository, such as 
-a filesystem.  This plugin could be called 'environments_sync.ps1' and would be stored in the 
+One such use case is to synchronise the environments on the Chef server with another repository, such as
+a filesystem.  This plugin could be called 'environments_sync.ps1' and would be stored in the
 <BASEDIR>\plugins\knife
 
 This would then be available to POSHKnife as a useable item, e.g.

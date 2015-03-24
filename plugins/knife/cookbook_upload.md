@@ -5,7 +5,7 @@ Uploads the specified cookbook to the Chef server
 
 ## Syntax
 
-    cookbook_upload [[-name] <String>] [[-path] <String>] [<CommonParameters>]
+    cookbook_upload [[-names] <String[]>] [[-path] <String>] [<CommonParameters>]
 
 ## Detailed Description
 
@@ -34,7 +34,7 @@ During upload those files that have been uploaded will be highlighted (when view
 
 |Name           |Description                                                           |Required  |PipelineInput|DefaultValue   |
 |---------------|----------------------------------------------------------------------|----------|-------------|---------------|
-|name           |Name of the cookbook(s) to upload                                     |false     |false        |               |
+|names          |Name of the cookbook(s) to upload                                     |false     |false        |               |
 |path           |The path where the cookbook should be created                         |false     |false        |               |
 
 ## Examples

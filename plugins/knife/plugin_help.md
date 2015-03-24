@@ -14,8 +14,8 @@ cmdlet.  This means that it is more difficult to display the help from a script
 
 This plugin displays the help for the named plugin.
 
-When a plugin is installed or listed its name will be based on a file name.  Thus the plugin associated 
-with the command 'POSHKnife node delete' is called 'node_delete'.  When help is requested about a 
+When a plugin is installed or listed its name will be based on a file name.  Thus the plugin associated
+with the command 'POSHKnife node delete' is called 'node_delete'.  When help is requested about a
 plugin the name of the plugin should be used.
 
 ## Parameters

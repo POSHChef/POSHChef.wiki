@@ -26,7 +26,7 @@ be found is displayed.
 |---------------|----------------------------------------------------------------------|----------|-------------|---------------|
 |name           |Name of the node to update the runlist on                             |false     |false        |               |
 |items          |String array of items to add to the runlist on the node               |false     |false        |               |
-|operation      |Type of operation being performed                                     |false     |false        |               |
+|operation      |Type of operation being performed Default operation is Add           |false     |false        |add            |
 
 ## Examples
 

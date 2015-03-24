@@ -39,7 +39,7 @@ role name is case-sensitive.
 
 |Name           |Description                                                           |Required  |PipelineInput|DefaultValue   |
 |---------------|----------------------------------------------------------------------|----------|-------------|---------------|
-|name           |List of names of users to delete                                      |false     |false        |               |
+|name           |List of roles to remove from Chef server                              |false     |false        |               |
 
 ## Examples
 

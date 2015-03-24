@@ -5,7 +5,8 @@ Upload an environment object to the chef server
 
 ## Syntax
 
-    environment_upload [[-InputObject] <Object>] [[-names] <String[]>] [<CommonParameters>]
+    environment_upload [-names <String[]>] [<CommonParameters>]
+environment_upload [-InputObject <Object>] [<CommonParameters>]
 
 ## Detailed Description
 
