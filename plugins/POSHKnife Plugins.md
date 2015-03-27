@@ -10,6 +10,7 @@ The following is a list of the plugins that are available:
 | [[client_delete]]      | Remove a client from the chef server                                    | stable |
 | [[client_list]]        | List all the clients registered on the chef server                      | stable |
 | [[cookbook_create]]    | Create a new cookbook in the cookbook path                              | stable |
+| [[cookbook_download]]  | Download and extend a community cookbook                                | stable |
 | [[cookbook_delete]]    | Delete a cookbook from the chef server                                  | stable |
 | [[cookbook_extend]]    | Extend a community cookbook to support POSHChef                         | stable |
 | [[cookbook_files]]     | List the files in a cookbook from the chef server                       | stable |

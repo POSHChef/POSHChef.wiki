@@ -2,6 +2,12 @@
 
 Whenever an update to POSHChef is made this page will be updated with information about what has been changed or removed.
 
+## Friday 27 March 2015
+
+A new POSHKnife plugin has been added that provides the ability to downlaod community cookbooks from the Chef Supermarket or any supermarket compatible url - [#21](https://github.com/POSHChef/POSHChef/issues/21)
+
+To do this the 7zip and SevenSharpZip libaries have been added to POSHChef so that the downloaded 'tar.gz' files can be unpacked into the cookbook directory.  By default the cookbook will be extended to handle the POSHChef cookbooks and recipes, but this can be turned off by using the '-noextend' argument.
+
 ## Tuesday 24 March 2015
 
 Added ability for POSHKnife plugins to have parameter annotation (using the CmdletBinding() class), this is logged in issue [#24](https://github.com/POSHChef/POSHChef/issues/24).  This means that mandatory parameters and default values are now respected properly.
