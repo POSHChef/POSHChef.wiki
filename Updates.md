@@ -2,6 +2,24 @@
 
 Whenever an update to POSHChef is made this page will be updated with information about what has been changed or removed.
 
+## Monday 13 April 2015
+
+A couple of enhancements and bugs have been fixed in this update.  These have been found during usage and development of another module that uses POSHChef which is why they are not logged as issues on GitHub.
+
+### Bugs
+
+- POSHChef was not closing the correct .NET stream in a Chef API call if that call failed
+- Role upload plugin was not checking the correct mandatory parameter name
+- Environment delete plugin was not retrieving the environment list from the POSHChef module function
+
+### Enchancements
+
+- Removed obsolete function 'Invoke-Knife' which was a hangover from early development
+- Refactored 'Get-Configuration' to use the new '-module' parameter when calling 'Write-Log'
+
+The last enhancement means that the Logging module needs to be upgraded when POSHChef is upgraded to this version.
+
+
 ## Friday 27 March 2015
 
 A new POSHKnife plugin has been added that provides the ability to downlaod community cookbooks from the Chef Supermarket or any supermarket compatible url - [#21](https://github.com/POSHChef/POSHChef/issues/21)
