@@ -38,17 +38,17 @@ When POSHChef runs it will ensure that the necessary directories exist.  The dir
 
 ```
 C:\POSHChef\
-├── cache
-├── conf
-│   ├── client.pem
-│   └── client.psd1
-├── handlers
-├── logs
-├── mof
-├── notification
-└── plugins
-    ├── chef
-    └── knife
++-- cache
++-- conf
+   +-- client.pem
+   +-- client.psd1
++-- handlers
++-- logs
++-- mof
++-- notification
++-- plugins
+    +-- chef
+    +-- knife
 ```
 
 Each directory has a specific purpose
