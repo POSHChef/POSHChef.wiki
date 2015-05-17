@@ -53,10 +53,6 @@ if ([String]::IsNullOrEmpty($username) -or [String]::IsNullOrEmpty($password)) {
 
   foreach ($wiki_file in $wiki_files) {
 
-    if ($wiki_file.Name -ne "invoke-poshchef.md") {
-      continue
-    }
-
     # determine the relative path from the here so that the location can be set properly
     $pattern = [System.Text.RegularExpressions.Regex]::Escape($here)
     $relative_path = $wiki_file.FullName -replace $pattern, ""
@@ -73,7 +69,7 @@ if ([String]::IsNullOrEmpty($username) -or [String]::IsNullOrEmpty($password)) {
       format = "markdown"
       location = $location
       title = $title
-      type = "documentation"
+      type = "documentation_poshchef"
       content = $content
       template = "documentation"
     } | ConvertTo-Json -Depth ([Int]::MaxValue)
@@ -93,7 +89,7 @@ if ([String]::IsNullOrEmpty($username) -or [String]::IsNullOrEmpty($password)) {
     $status.content
 
   }
-return
+
   # Now iterate around the images and upload these as well
   $image_dir = Join-Path $here "\images"
   $image_files = Get-ChildItem -Path $image_dir -Recurse
