@@ -80,6 +80,7 @@ if ([String]::IsNullOrEmpty($username) -or [String]::IsNullOrEmpty($password)) {
       body = $postbody
       headers = $headers
       contenttype = "application/json"
+      usebasicparsing = $true
       uri = "{0}/content/{1}" -f $baseuri, $title
     }
 
@@ -130,6 +131,7 @@ if ([String]::IsNullOrEmpty($username) -or [String]::IsNullOrEmpty($password)) {
       body = $postbody
       headers = $headers
       contenttype = "application/json"
+      usebasicparsing = $true
       uri = "{0}/asset/{1}" -f $baseuri, $image_file.basename
     }
 
