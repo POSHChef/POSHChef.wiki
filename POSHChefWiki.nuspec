@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <version>0.0.0.0</version>
+    <authors>POSHChef Development Team</authors>
+    <owners>POSHChef Development Team</owners>
+    <id>POSHChef.Documentation</id>
+    <title>POSHChef Documentation</title>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>POSHChef documentation Package</description>
+    <copyright>Apache License, Version 2.0</copyright>
+    <iconUrl>https://raw.githubusercontent.com/wiki/POSHChef/POSHChef/images/poshchef_icon.png</iconUrl>
+  </metadata>
+  <files>
+    <file src="**\*.md" target="content\poshchef.docs" exclude="" />
+    <file src="**\*.ico" target="content\poshchef.docs" exclude="" />
+    <file src="**\*.png" target="content\poshchef.docs" exclude="" />
+  </files>
+</package>
