@@ -26,7 +26,7 @@ If a new cookbook was created called POSHChef using the command `knife cookbook 
     |-- templates/
     |   |-- default /
     |-- metadata.rb
-  
+
   With recipes suitable for PowerShell added to the cookbook the structure now looks like:
 
     |-- attributes/
@@ -49,11 +49,75 @@ If a new cookbook was created called POSHChef using the command `knife cookbook 
     |-- templates/
     |   |-- default /
     |-- metadata.rb
+    |-- poshchefignore
 
 **NB The second directory called 'POSHChef' in the files directory is the name of the cookbook.**
 
-If this is a cookbook that is being modified for use with POSHChef then the recipes in the POSHChef structure are tailored to be the same as those in the stock recipe directory.  This is so that the recipe can still be selected from the Chef Web Console and assigned to a machine.  Indeed when the POSHKnife utility is run to upload this cookbook it will ensure that valid Ruby stub files are created in the recipe folder. 
+If this is a cookbook that is being modified for use with POSHChef then the recipes in the POSHChef structure are tailored to be the same as those in the stock recipe directory.  This is so that the recipe can still be selected from the Chef Web Console and assigned to a machine.  Indeed when the POSHKnife utility is run to upload this cookbook it will ensure that valid Ruby stub files are created in the recipe folder.
 
 Additionally the information in the metadata.psd1 file is used to code gen a metadata.rb file.  This only happens if the file does not exist, but it must exist if it is a new cookbook being created.
 
-When POSHChef runs it will only download the files in the POSHChef directory which are valid PowerShell data and scrip files.  Any attributes that have been defined here are parsed and converged with those from the Role and the Environment settings and used in the run.  The resultant set are posted back to the Chef server so that they can be used in search queries in recipes.
+When POSHChef runs it will only download the files in the POSHChef directory which are valid PowerShell data and script files.  Any attributes that have been defined here are parsed and converged with those from the Role and the Environment settings and used in the run.  The resultant set are posted back to the Chef server so that they can be used in search queries in recipes.
+
+Ignoring files on upload
+------------------------
+
+One of the features of Chef is that files can be ignored when they are uploaded to the chef server.  It was hoped that POSHChef would be able to use the same ```chefignore``` file to identify which files to ignore however the patterns within it are not compatible with PowerShell.
+
+The ```chefignore``` file uses a glob pattern that is run through the Ruby ```fnmatch``` command which has a rich pattern.  However PowerShell globbing only supports '&#42;', '?', and '[]' which is not enough for the patterns that can be found in ```chefignore```.
+
+To get around this a new file called ```poshchefignore``` can be added to a cookbook.  Indeed if a cookbook is created or extended by POSHKnife this file will be put into place at the root of the cookbook.
+
+To try and capture most of the scenarios that might be encountered the file contains the following:
+
+```
+  # POSHChef Ignore file
+  # Patterns in this file are used by POSHChef to ensure that
+  # unnecssary files are not uploaded to the chef server
+
+  # The '#' character can be used to add comments to the file
+
+  # Blank lines will be surpressed
+
+  # Standard files #
+  ##################
+  poshchefignore
+  chefignore
+  *.gitignore
+  *.git
+
+  # Project and Solution Files #
+  ##############################
+  *.csproj
+  *.csproj.vspscc
+  *bin
+  *obj
+  *.sln
+  *.vssscc
+
+  ## COMPILED ##
+  ##############
+  a.out
+  *.pyc
+  *.so
+  *.com
+  *.class
+  *.dll
+  *.exe
+
+  # Testing #
+  ###########
+  .watchr
+  .rspec
+  spec\*
+  spec\fixtures\*
+  test\*
+  features\*
+  Guardfile
+  Procfile
+
+  # Vagrant #
+  ###########
+  .vagrant
+  Vagrantfile
+```
