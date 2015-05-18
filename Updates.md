@@ -2,7 +2,7 @@
 
 Whenever an update to POSHChef is made this page will be updated with information about what has been changed or removed.
 
-## Monday 18 April 2015
+## Monday 18 May 2015
 
 Added support for ignoring files during an upload of a cookbook.  This is similar to the ```chefignore``` file but has to use its own ```poshchefignore``` file due to the differences between globbing in Ruby and PowerShell.
 
