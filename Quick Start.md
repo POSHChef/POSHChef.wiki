@@ -14,11 +14,25 @@ If not the Windows Management Framework package can be downloaded from http://ww
 
 Download and install the 'Logging' and 'POSHChef' modules from GitHub.  This method assumes that Git is installed on the machines onto which POSHChef will be installed.  However it is possible to download the Zip file of the repository if this is not the case.  Please see [[Notes]] for more information.
 
+### 32 Bit Windows
+
 ```PowerShell
 PS C:\> cd \Windows\System32\WindowsPowerShell\v1.0\Modules
 PS C:\Windows\System32\WindowsPowerShell\v1.0\Modules> git clone https://github.com/POSHChef/Logging
 PS C:\Windows\System32\WindowsPowerShell\v1.0\Modules> git clone https://github.com/POSHChef/POSHChef
 ```
+
+### 64 Bit Windows
+Due to 'git' being a 32 bit application on Windows the clone above will not put the files in the correct directory.  To ensure that the modules are put in the right place the commands that should be run are as follows:
+
+```PowerShell
+PS C:\> git clone https://github.com/POSHChef/Logging c:\Windows\Sysnative\WindowsPowerShell\v1.0\Modules\Logging
+PS C:\> git clone https://github.com/POSHChef/POSHChef c:\Windows\Sysnative\WindowsPowerShell\v1.0\Modules\POSHChef
+```
+
+Sysnative is a special redirect for 32 bit processes so that they can see the 64 bit area of Windows.
+
+NOTE:  When the builds for POSHChef and Logging have been finalised then the installation of this modules will be via Nuget.
 
 ## Server Steps
 
