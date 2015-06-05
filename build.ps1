@@ -123,6 +123,7 @@ if ([String]::IsNullOrEmpty($username) -or [String]::IsNullOrEmpty($password)) {
       width = $img.width
       subdir = $subdir
       filename = $image_file.Name
+      template = "documentation"
     } | ConvertTo-Json
 
     # Build up hashtable of arguments to post
